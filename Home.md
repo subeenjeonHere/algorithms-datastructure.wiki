@@ -1,1 +1,15 @@
-Welcome to the ps_baekprogrammers wiki!
+# To-Do
+
+알고리즘 | 세부 | 기타
+-- | -- | --
+DFS |   |  
+BFS |   |  
+DP |   |  
+그리디 |   |  
+완전탐색 |   |  
+Hash |   |  
+정렬 |   |  
+시뮬 |   |  
+백트래킹 |   |  
+다익스트라 |   |  
+수학 🖤 |   |  
